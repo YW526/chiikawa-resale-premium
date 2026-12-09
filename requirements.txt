@@ -1,0 +1,6 @@
+pandas
+matplotlib
+scikit-learn
+xgboost
+python-docx
+python-pptx
